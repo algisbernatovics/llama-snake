@@ -104,6 +104,51 @@ const ROWS = [
   },
 ];
 
+const STRUCTURED_DATA = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://llama-snake.vercel.app/#website",
+      url: "https://llama-snake.vercel.app/",
+      name: "Llama Snake",
+      description:
+        "One prompt, three local LLMs, three generated Next.js snake games, and an honest benchmark from an RTX 3080 + GTX 1080 desktop.",
+      inLanguage: "en",
+      author: {
+        "@type": "Person",
+        name: "Aļģis Bernatovičs",
+        url: "https://github.com/algisbernatovics",
+      },
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://llama-snake.vercel.app/#games",
+      name: "Llama Snake — generated game runs",
+      itemListElement: [
+        {
+          "@type": "ListItem",
+          position: 1,
+          name: "Qwen4-35B-A3B snake game — best result",
+          url: "https://llama-snake.vercel.app/play/qwen4",
+        },
+        {
+          "@type": "ListItem",
+          position: 2,
+          name: "Qwen3.6-35B-A3B snake game — playable",
+          url: "https://llama-snake.vercel.app/play/qwen3.6",
+        },
+        {
+          "@type": "ListItem",
+          position: 3,
+          name: "Gemma4-26B snake game — broken, kept as generated",
+          url: "https://llama-snake.vercel.app/play/gemma4",
+        },
+      ],
+    },
+  ],
+};
+
 function Badge({ verdict, children }: { verdict: Game["verdict"]; children: React.ReactNode }) {
   return <span className={`badge badge-${verdict}`}>{children}</span>;
 }
@@ -111,6 +156,10 @@ function Badge({ verdict, children }: { verdict: Game["verdict"]; children: Reac
 export default function Home() {
   return (
     <div className="page">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA) }}
+      />
       <header className="topbar">
         <a className="brand" href="#top">
           <span className="brand-mark" aria-hidden="true">▸</span> Llama Snake
