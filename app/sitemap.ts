@@ -9,5 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/play/qwen4`, lastModified: LASTMOD, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/play/qwen3.6`, lastModified: LASTMOD, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE}/play/gemma4`, lastModified: LASTMOD, changeFrequency: "weekly", priority: 0.6 },
+    { url: `${BASE}/privacy`, lastModified: LASTMOD, changeFrequency: "yearly", priority: 0.3 },
   ];
 }

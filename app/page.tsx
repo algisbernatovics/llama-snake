@@ -1,3 +1,4 @@
+import { SiteFooter } from "@/components/SiteFooter";
 const REPO = "https://github.com/algisbernatovics/llama-snake";
 const ROUTER_REPO = "https://github.com/algisbernatovics/llama-server";
 
@@ -401,17 +402,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div>
-          <span className="brand-mark" aria-hidden="true">▸</span> <strong>Llama Snake</strong> ·
-          MIT · built by Aļģis Bernatovičs
-        </div>
-        <div className="footer-links">
-          <a href={REPO}>GitHub</a>
-          <a href={ROUTER_REPO}>llama-server</a>
-          <a href={`${REPO}/blob/main/BENCHMARK.md`}>Benchmark</a>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
