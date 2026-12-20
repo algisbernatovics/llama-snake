@@ -1,0 +1,153 @@
+{
+  "slug": "gemma4-26b",
+  "model": "Gemma4-26B",
+  "quant": "UD-Q4_K_M",
+  "source": {
+    "files_scanned": 20,
+    "source_files": [
+      ".gitignore",
+      "AGENTS.md",
+      "eslint.config.mjs",
+      "next-env.d.ts",
+      "next.config.ts",
+      "package.json",
+      "src/app/favicon.ico",
+      "src/app/globals.css",
+      "src/app/layout.tsx",
+      "src/app/page.tsx",
+      "src/components/SnakeGame.tsx",
+      "src/types/game.ts",
+      "tsconfig.json"
+    ],
+    "dependencies": [
+      "next",
+      "react",
+      "react-dom"
+    ],
+    "no_game_engine": true,
+    "arrow_keys": true,
+    "wasd": true,
+    "reverse_guard": false,
+    "local_storage": true,
+    "pause": true,
+    "restart": true,
+    "speed_scaling": true,
+    "game_over": true,
+    "on_screen_controls": true,
+    "uses_request_animation_frame": false,
+    "uses_canvas": false,
+    "lines_page": 1,
+    "dependencies_after_install": [
+      "next",
+      "react",
+      "react-dom"
+    ]
+  },
+  "started_at": "2026-12-20T17:50:47.706Z",
+  "readme": {
+    "present": true,
+    "lines": 57,
+    "has_npm_install": true,
+    "has_npm_dev": false,
+    "has_built_by": true,
+    "has_self_configuration": true,
+    "mentions_model": true,
+    "mentions_quant": true,
+    "mentions_ctx": true,
+    "mentions_reasoning": true,
+    "mentions_build_verify": true,
+    "tail": " hook. The delay between ticks is dynamically adjusted to control the speed.\n- **Rendering:** The game board is rendered as a CSS Grid, where each cell is a `div`. This approach ensures efficient rendering of the snake and food.\n- **State Management:** React's `useState` and `useRef` hooks manage the snake's segments, food position, current direction, score, and game status (running, paused, game over).\n- **Scoring & Speed:** Each piece of food consumed adds 10 points to the score. For every 50 points earned, the game speed increases by reducing the tick interval.\n- **Collision Detection:** \n  - **Wall Collision:** Checks if the head's coordinates are outside the grid boundaries.\n  - **Self Collision:** Checks if the head's coordinates overlap with any segment of the snake's body.\n\n## Verification\n\nThe project was verified using the following commands:\n\n1. `npm install`: Successfully installed all dependencies.\n2. `npm run build`: Successfully compiled the Next.js application and generated optimized static assets.\n\n## Built by\n\nGemma4-26B | UD-Q4_K_M | 64K | high | 2026-12-20\n\n### Self configuration\n\n- **Runtime Configuration:**\n  - Model ID: `Gemma4-26B`\n  - Quantization: `UD-Q4_K_M`\n  - Context Window: `64K`\n  - Reasoning Effort: `high`\n- **Build Configuration:**\n  - Framework: Next.js 16.5.3 (App Router, TypeScript, Tailwind CSS)\n  - Commands: `npm install`, `npm run build`\n"
+  },
+  "install": {
+    "ok": true,
+    "status": 0,
+    "signal": null,
+    "seconds": 5.9,
+    "output": "\nadded 360 packages, and audited 361 packages in 6s\n\n140 packages are looking for funding\n  run `npm fund` for details\n\nfound 0 vulnerabilities\n\nnpm WARN ERESOLVE overriding peer dependency\nnpm WARN While resolving: eslint-plugin-import@2.32.0\nnpm WARN Found: eslint@10.17.0\nnpm WARN node_modules/eslint\nnpm WARN   dev eslint@\"^10\" from the root project\nnpm WARN   10 more (@eslint-community/eslint-utils, ...)\nnpm WARN \nnpm WARN Could not resolve dependency:\nnpm WARN peer eslint@\"^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9\" from eslint-plugin-import@2.32.0\nnpm WARN node_modules/eslint-config-next/node_modules/eslint-plugin-import\nnpm WARN   eslint-plugin-import@\"^2.32.0\" from eslint-config-next@16.5.3\nnpm WARN   node_modules/eslint-config-next\nnpm WARN   1 more (eslint-import-resolver-typescript)\nnpm WARN \nnpm WARN Conflicting peer dependency: eslint@9.39.5\nnpm WARN node_modules/eslint\nnpm WARN   peer eslint@\"^2 || ^3 || ^4 || ^5 || ^6 || ^7.2.0 || ^8 || ^9\" from eslint-plugin-import@2.32.0\nnpm WARN   node_modules/eslint-config-next/node_modules/eslint-plugin-import\nnpm WARN     eslint-plugin-import@\"^2.32.0\" from eslint-config-next@16.5.3\nnpm WARN     node_modules/eslint-config-next\nnpm WARN     1 more (eslint-import-resolver-typescript)\nnpm WARN ERESOLVE overriding peer dependency\nnpm WARN While resolving: eslint-plugin-jsx-a11y@6.10.2\nnpm WARN Found: eslint@10.17.0\nnpm WARN node_modules/eslint\nnpm WARN   dev eslint@\"^10\" from the root project\nnpm WARN   10 more (@eslint-community/eslint-utils, ...)\nnpm WARN \nnpm WARN Could not resolve dependency:\nnpm WARN peer eslint@\"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9\" from eslint-plugin-jsx-a11y@6.10.2\nnpm WARN node_modules/eslint-config-next/node_modules/eslint-plugin-jsx-a11y\nnpm WARN   eslint-plugin-jsx-a11y@\"^6.10.0\" from eslint-config-next@16.5.3\nnpm WARN   node_modules/eslint-config-next\nnpm WARN \nnpm WARN Conflicting peer dependency: eslint@9.39.5\nnpm WARN node_modules/eslint\nnpm WARN   peer eslint@\"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9\" from eslint-plugin-jsx-a11y@6.10.2\nnpm WARN   node_modules/eslint-config-next/node_modules/eslint-plugin-jsx-a11y\nnpm WARN     eslint-plugin-jsx-a11y@\"^6.10.0\" from eslint-config-next@16.5.3\nnpm WARN     node_modules/eslint-config-next\nnpm WARN ERESOLVE overriding peer dependency\nnpm WARN While resolving: eslint-plugin-react@7.37.5\nnpm WARN Found: eslint@10.17.0\nnpm WARN node_modules/eslint\nnpm WARN   dev eslint@\"^10\" from the root project\nnpm WARN   10 more (@eslint-community/eslint-utils, ...)\nnpm WARN \nnpm WARN Could not resolve dependency:\nnpm WARN peer eslint@\"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7\" from eslint-plugin-react@7.37.5\nnpm WARN node_modules/eslint-config-next/node_modules/eslint-plugin-react\nnpm WARN   eslint-plugin-react@\"^7.37.0\" from eslint-config-next@16.5.3\nnpm WARN   node_modules/eslint-config-next\nnpm WARN \nnpm WARN Conflicting peer dependency: eslint@9.39.5\nnpm WARN node_modules/eslint\nnpm WARN   peer eslint@\"^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7\" from eslint-plugin-react@7.37.5\nnpm WARN   node_modules/eslint-config-next/node_modules/eslint-plugin-react\nnpm WARN     eslint-plugin-react@\"^7.37.0\" from eslint-config-next@16.5.3\nnpm WARN     node_modules/eslint-config-next\n"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "typecheck": {
+    "skipped": true
+  },
+  "build": {
+    "ok": true,
+    "status": 0,
+    "signal": null,
+    "seconds": 4.4,
+    "output": "\n> finished@0.1.0 build\n> next build\n\n▲ Next.js 16.5.3 (Turbopack)\n✓ Running next.config.ts took 23ms\n⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache\nAttention: Next.js now collects completely anonymous telemetry regarding usage.\nThis information is used to shape Next.js' roadmap and prioritize features.\nYou can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:\nhttps://nextjs.org/telemetry\n\n- Cache Components enabled\n- Partial Prefetching enabled\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 1443ms\n  Running TypeScript ...\n  Finished TypeScript in 1403ms ...\n  Collecting page data using 5 workers ...\n  Generating static pages using 5 workers (0/4) ...\n  Generating static pages using 5 workers (1/4) \r\n  Generating static pages using 5 workers (2/4) \r\n  Generating static pages using 5 workers (3/4) \r\n✓ Generating static pages using 5 workers (4/4) in 195ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /\n└ ○ /_not-found\n\n\n○  (Static)  prerendered as static content\n\n\n"
+  },
+  "tests": {
+    "skipped": true
+  },
+  "server_up": true,
+  "browser": {
+    "url": "http://127.0.0.1:3101",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "http_status": 200,
+    "title": "Create Next App",
+    "dark_theme": {
+      "bodyLum": 0.025007843137254904,
+      "isDark": true
+    },
+    "layout": {
+      "innerWidth": 1280,
+      "innerHeight": 900,
+      "scrollWidth": 1280,
+      "scrollHeight": 900
+    },
+    "dpad_svg_icons": 0,
+    "canvas": [],
+    "buttons": [
+      {
+        "text": "▲",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "◀",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "▼",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "▶",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "Pause",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "Restart",
+        "aria": "",
+        "title": ""
+      }
+    ],
+    "dpad_buttons": 4,
+    "clicked_start": true,
+    "motion_dom": false,
+    "motion_visual": true,
+    "motion": true,
+    "after_start_text": "SNAKE\nSCORE\n0\nBEST\n0\n▲\n◀\n▼\n▶\nPause\nRestart",
+    "keyboard_dispatched": true,
+    "pause_toggle": true,
+    "dpad_clicked": true,
+    "gameover_text": true,
+    "local_storage": {},
+    "gameover_snapshot_text": "SNAKE\nSCORE\n0\nBEST\n0\n▲\n◀\n▼\n▶\nPause\nRestart",
+    "reload_text": "SNAKE\nSCORE\n0\nBEST\n0\n▲\n◀\n▼\n▶\nPause\nRestart"
+  },
+  "finished_at": "2026-12-20T17:51:12.193Z"
+}

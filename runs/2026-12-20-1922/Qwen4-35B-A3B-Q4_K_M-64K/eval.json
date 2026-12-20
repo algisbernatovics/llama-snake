@@ -1,0 +1,165 @@
+{
+  "slug": "qwen4-35b-a3b",
+  "model": "Qwen4-35B-A3B-Q4_K_M",
+  "quant": "Q4_K_M",
+  "source": {
+    "files_scanned": 15,
+    "source_files": [
+      ".gitignore",
+      "app/globals.css",
+      "app/layout.tsx",
+      "app/page.tsx",
+      "components/OnScreenControls.tsx",
+      "components/SnakeGame.tsx",
+      "hooks/useSnakeGame.ts",
+      "lib/game.ts",
+      "next-env.d.ts",
+      "next.config.mjs",
+      "package.json",
+      "smoke-test.mjs",
+      "tsconfig.json"
+    ],
+    "dependencies": [
+      "next",
+      "react",
+      "react-dom"
+    ],
+    "no_game_engine": true,
+    "arrow_keys": true,
+    "wasd": true,
+    "reverse_guard": true,
+    "local_storage": true,
+    "pause": true,
+    "restart": true,
+    "speed_scaling": true,
+    "game_over": true,
+    "on_screen_controls": true,
+    "uses_request_animation_frame": false,
+    "uses_canvas": false,
+    "lines_page": 16,
+    "dependencies_after_install": [
+      "next",
+      "react",
+      "react-dom"
+    ]
+  },
+  "started_at": "2026-12-20T17:51:42.277Z",
+  "readme": {
+    "present": true,
+    "lines": 142,
+    "has_npm_install": true,
+    "has_npm_dev": true,
+    "has_built_by": true,
+    "has_self_configuration": true,
+    "mentions_model": true,
+    "mentions_quant": true,
+    "mentions_ctx": true,
+    "mentions_reasoning": true,
+    "mentions_build_verify": true,
+    "tail": "success: all 22 checks passed, covering movement, eating (+10, growth,\n   speed-up, food respawn off the snake), wall collision, self collision,\n   tail-vacating move safety, reverse-into-neck rejection (live and buffered\n   turns), turn buffering, idle start, speed floor, and paused no-op.\n\n4. Dev-server check: `npm run dev -- -p 3123`, then\n   `curl http://localhost:3123/`\n   → success: HTTP 200; the served HTML contained the title, the 441 board\n   cells (21×21), the food cell, the score HUD, the D-pad, and the\n   \"Ready to play?\" start overlay.\n\n## Built by\n\nBuilt by Qwen4-35B-A3B-Q4_K_M (quantization Q4_K_M, 64K context window,\nhigh reasoning effort) on 2026-12-20.\n\n### Self configuration\n\nRuntime configuration:\n\n- Model id: `Qwen4-35B-A3B-Q4_K_M`\n- Quantization: `Q4_K_M`\n- Context window: `64K` (65536 tokens)\n- Reasoning effort: `high`\n- Date: 2026-12-20\n\nBuild configuration:\n\n- Framework: Next.js 14.2.35 (App Router), React 18.3.1, React-DOM 18.3.1,\n  TypeScript 5.9.3 (`strict`), Node v22.22.1, npm 9.2.0\n- Runtime: Node.js v22.22.1, npm 9.2.0\n- Verification commands: `npm install --no-audit --no-fund` (29 packages),\n  `npm run build` (compiled successfully, 4/4 static pages),\n  `npx tsc lib/game.ts --outDir .tmp-test --module nodenext --target es2022`\n  + `node smoke-test.mjs` (22/22 checks passed),\n  `npm run dev -- -p 3123` + `curl` (HTTP 200, full board markup served)"
+  },
+  "install": {
+    "ok": true,
+    "status": 0,
+    "signal": null,
+    "seconds": 4.7,
+    "output": "\nadded 29 packages, and audited 30 packages in 4s\n\n3 packages are looking for funding\n  run `npm fund` for details\n\n2 vulnerabilities (1 high, 1 critical)\n\nTo address all issues (including breaking changes), run:\n  npm audit fix --force\n\nRun `npm audit` for details.\n\n"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "typecheck": {
+    "skipped": true
+  },
+  "build": {
+    "ok": true,
+    "status": 0,
+    "signal": null,
+    "seconds": 10.8,
+    "output": "\n> ai-snake@1.0.0 build\n> next build\n\n⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache\nAttention: Next.js now collects completely anonymous telemetry regarding usage.\nThis information is used to shape Next.js' roadmap and prioritize features.\nYou can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:\nhttps://nextjs.org/telemetry\n\n  ▲ Next.js 14.2.35\n\n   Creating an optimized production build ...\n ✓ Compiled successfully\n   Linting and checking validity of types ...\n   Collecting page data ...\n   Generating static pages (0/4) ...\n   Generating static pages (1/4) \r\n   Generating static pages (2/4) \r\n   Generating static pages (3/4) \r\n ✓ Generating static pages (4/4)\n   Finalizing page optimization ...\n   Collecting build traces ...\n\nRoute (app)                              Size     First Load JS\n┌ ○ /                                    2.66 kB        89.9 kB\n└ ○ /_not-found                          875 B          88.1 kB\n+ First Load JS shared by all            87.2 kB\n  ├ chunks/117-ceb5ee30655d2e76.js       31.7 kB\n  ├ chunks/fd9d1056-253d8695cd74475a.js  53.7 kB\n  └ other shared chunks (total)          1.85 kB\n\n\n○  (Static)  prerendered as static content\n\n\n"
+  },
+  "tests": {
+    "skipped": true
+  },
+  "server_up": true,
+  "browser": {
+    "url": "http://127.0.0.1:3103",
+    "consoleErrors": [],
+    "pageErrors": [],
+    "http_status": 200,
+    "title": "Snake",
+    "dark_theme": {
+      "bodyLum": 0.053522352941176465,
+      "isDark": true
+    },
+    "layout": {
+      "innerWidth": 1280,
+      "innerHeight": 900,
+      "scrollWidth": 1280,
+      "scrollHeight": 1123
+    },
+    "dpad_svg_icons": 0,
+    "canvas": [],
+    "buttons": [
+      {
+        "text": "Start",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "Restart",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "Start",
+        "aria": "",
+        "title": ""
+      },
+      {
+        "text": "↑",
+        "aria": "Move up",
+        "title": ""
+      },
+      {
+        "text": "←",
+        "aria": "Move left",
+        "title": ""
+      },
+      {
+        "text": "▶",
+        "aria": "Start",
+        "title": ""
+      },
+      {
+        "text": "→",
+        "aria": "Move right",
+        "title": ""
+      },
+      {
+        "text": "↓",
+        "aria": "Move down",
+        "title": ""
+      }
+    ],
+    "dpad_buttons": 5,
+    "clicked_start": true,
+    "motion_dom": true,
+    "motion_visual": true,
+    "motion": true,
+    "after_start_text": "SNAKE\n\nEat, grow, and don’t hit the edges. Every apple makes you faster.\n\nSCORE\n10\nBEST\n0\nSPEED\n1.0×\nSTATUS\nPlaying\nPause\nRestart\n↑\n←\n❚❚\n→\n↓\n\n↑ ↓ ← → or W A S D to steer · Space / P pause · R restart",
+    "keyboard_dispatched": true,
+    "pause_toggle": true,
+    "dpad_clicked": true,
+    "gameover_text": true,
+    "local_storage": {
+      "ai-sna…e.v1": "10"
+    },
+    "gameover_snapshot_text": "SNAKE\n\nEat, grow, and don’t hit the edges. Every apple makes you faster.\n\nSCORE\n0\nBEST\n10\nSPEED\n1.0×\nSTATUS\nGame over\nNew game\nRestart\nGame over\n\nScore: 0\n\nBest: 10\n\nNew game\n↑\n←\n↺\n→\n↓\n\n↑ ↓ ← → or W A S D to steer · Space / P pause · R restart",
+    "reload_text": "SNAKE\n\nEat, grow, and don’t hit the edges. Every apple makes you faster.\n\nSCORE\n0\nBEST\n10\nSPEED\n1.0×\nSTATUS\nReady\nStart\nRestart\nReady to play?\n\nSteer with the arrow keys or WASD, or use the on-screen controls below. Eat the food, avoid the walls and your own tail.\n\nStart\n↑\n←\n▶\n→\n↓\n\n↑ ↓ ← → or W A S D to steer · Space / P pause · R restart"
+  },
+  "finished_at": "2026-12-20T17:52:11.046Z"
+}

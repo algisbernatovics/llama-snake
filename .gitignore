@@ -1,0 +1,18 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# generated static exports built from snakes/ by scripts/build-games.mjs
+public/play/
+.build-games/
+
+# benchmark transient files (meta.json / eval.json / methodology.md are committed)
+runs/**/finished/
+runs/**/hermes.log
+runs/**/response.txt
+runs/**/usage.json
+scripts/__pycache__/
+tests/__pycache__/
+.vercel

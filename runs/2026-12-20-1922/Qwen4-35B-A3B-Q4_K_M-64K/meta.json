@@ -1,0 +1,102 @@
+{
+  "status": "complete",
+  "slug": "qwen4-35b-a3b",
+  "model": "Qwen4-35B-A3B-Q4_K_M",
+  "quant": "Q4_K_M",
+  "params": "35B-A3B",
+  "architecture": "Qwen4 MoE (official ggml-org GGUF)",
+  "ctx_tokens": 65536,
+  "ctx": "64K",
+  "reasoning_effort": "high",
+  "date": "2026-12-20",
+  "prompt_sha256": "330c2706044859559603166259880c5cff237c13b9a1efb05cc83a0fafbe39ef",
+  "started_at": "2026-12-20T19:29:31+02:00",
+  "ended_at": "2026-12-20T19:50:32+02:00",
+  "wall_seconds": 1260.37,
+  "exit_code": 0,
+  "timed_out": false,
+  "model_ready_seconds": 18.03,
+  "usage": {
+    "input_tokens": 784854,
+    "output_tokens": 34264,
+    "reasoning_tokens": 0,
+    "total_tokens": 819118,
+    "api_calls": 20,
+    "completed": true,
+    "failed": false,
+    "session_id": "local-9096a1b3b9c05a810131b4b9123983f14789e8124492d1abc74b79c2c2a18217"
+  },
+  "hermes": {
+    "version": "Hermes Agent v0.23.3+1.gea43139.dirty (2026.9.24) \u00b7 stable \u00b7 local ea43139575c8",
+    "provider": "llamacpp",
+    "toolsets": "terminal,file,web,browser,todo",
+    "skills_toolset": "disabled (clean rerun: no skills catalog in system prompt)",
+    "flags": [
+      "-z",
+      "--provider llamacpp",
+      "--reasoning high",
+      "--ignore-rules",
+      "-t",
+      "terminal,file,web,browser,todo"
+    ]
+  },
+  "llama_server": {
+    "build": "version: 1.1.1-dev (build 13171, commit 88405c1)",
+    "requests": 20,
+    "decode_tokens": 34264,
+    "decode_seconds": 1138.574,
+    "decode_tokens_per_second": 30.09,
+    "prompt_tokens_logged": 34057,
+    "prompt_seconds": 58.057,
+    "effective_tokens_per_second": 30.09
+  },
+  "gpus_before": [
+    "0, NVIDIA GeForce RTX 3080, 648 MiB, 10240 MiB, 580.196.07",
+    "1, NVIDIA GeForce GTX 1080, 7 MiB, 8192 MiB, 580.196.07"
+  ],
+  "host": {
+    "cpu": "x86_64",
+    "os": "Linux 7.0.0-48-generic",
+    "gpu_note": "RTX 3080 10 GiB sm_86 + GTX 1080 8 GiB sm_61"
+  },
+  "project": {
+    "required_present": {
+      "package.json": true,
+      "README.md": true,
+      "app_page": true
+    },
+    "page_path": "app/page.tsx",
+    "file_count": 15,
+    "files": [
+      ".gitignore",
+      "README.md",
+      "app/globals.css",
+      "app/layout.tsx",
+      "app/page.tsx",
+      "components/OnScreenControls.tsx",
+      "components/SnakeGame.tsx",
+      "hooks/useSnakeGame.ts",
+      "lib/game.ts",
+      "next-env.d.ts",
+      "next.config.mjs",
+      "package-lock.json",
+      "package.json",
+      "smoke-test.mjs",
+      "tsconfig.json"
+    ],
+    "total_lines_scanned": 1795,
+    "page_lines": 15,
+    "readme_lines": 142,
+    "next_version": "^14.2.0",
+    "react_version": "^18.3.1"
+  },
+  "artifacts": {
+    "work_dir": "runs/2026-12-20-1922/Qwen4-35B-A3B-Q4_K_M-64K/finished",
+    "response_bytes": 1481,
+    "hermes_log_bytes": 0
+  },
+  "gpus_after": [
+    "0, NVIDIA GeForce RTX 3080, 8376 MiB, 10240 MiB, 580.196.07",
+    "1, NVIDIA GeForce GTX 1080, 7223 MiB, 8192 MiB, 580.196.07"
+  ]
+}

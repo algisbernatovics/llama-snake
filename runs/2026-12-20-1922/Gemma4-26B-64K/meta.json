@@ -1,0 +1,106 @@
+{
+  "status": "complete",
+  "slug": "gemma4-26b",
+  "model": "Gemma4-26B",
+  "quant": "UD-Q4_K_M",
+  "params": "26B-A4B",
+  "architecture": "Gemma 4 MoE (Google, Unsloth dynamic GGUF)",
+  "ctx_tokens": 65536,
+  "ctx": "64K",
+  "reasoning_effort": "high",
+  "date": "2026-12-20",
+  "prompt_sha256": "a30bcb78a11493c2df5a6acb76e21d6d2ba7e1129a0da9e3a1571b645c1111da",
+  "started_at": "2026-12-20T19:21:06+02:00",
+  "ended_at": "2026-12-20T19:25:01+02:00",
+  "wall_seconds": 234.37,
+  "exit_code": 0,
+  "timed_out": false,
+  "model_ready_seconds": 18.57,
+  "usage": {
+    "input_tokens": 183968,
+    "output_tokens": 7575,
+    "reasoning_tokens": 0,
+    "total_tokens": 191543,
+    "api_calls": 15,
+    "completed": true,
+    "failed": false,
+    "session_id": "local-8eb4f4faf71edd7c88011e73cccd64d44c0e8229f027b9a853483c697623c84c"
+  },
+  "hermes": {
+    "version": "Hermes Agent v0.23.3+1.gea43139.dirty (2026.9.24) \u00b7 stable \u00b7 local ea43139575c8",
+    "provider": "llamacpp",
+    "toolsets": "terminal,file,web,browser,todo",
+    "skills_toolset": "disabled (clean rerun: no skills catalog in system prompt)",
+    "flags": [
+      "-z",
+      "--provider llamacpp",
+      "--reasoning high",
+      "--ignore-rules",
+      "-t",
+      "terminal,file,web,browser,todo"
+    ]
+  },
+  "llama_server": {
+    "build": "version: 1.1.1-dev (build 13171, commit 88405c1)",
+    "requests": 15,
+    "decode_tokens": 7575,
+    "decode_seconds": 151.316,
+    "decode_tokens_per_second": 50.06,
+    "prompt_tokens_logged": 17552,
+    "prompt_seconds": 26.636,
+    "effective_tokens_per_second": 50.06
+  },
+  "gpus_before": [
+    "0, NVIDIA GeForce RTX 3080, 834 MiB, 10240 MiB, 580.196.07",
+    "1, NVIDIA GeForce GTX 1080, 7 MiB, 8192 MiB, 580.196.07"
+  ],
+  "host": {
+    "cpu": "x86_64",
+    "os": "Linux 7.0.0-48-generic",
+    "gpu_note": "RTX 3080 10 GiB sm_86 + GTX 1080 8 GiB sm_61"
+  },
+  "project": {
+    "required_present": {
+      "package.json": true,
+      "README.md": true,
+      "app_page": true
+    },
+    "page_path": "src/app/page.tsx",
+    "file_count": 19,
+    "files": [
+      ".gitignore",
+      "AGENTS.md",
+      "README.md",
+      "eslint.config.mjs",
+      "next-env.d.ts",
+      "next.config.ts",
+      "package-lock.json",
+      "package.json",
+      "public/file.svg",
+      "public/globe.svg",
+      "public/next.svg",
+      "public/vercel.svg",
+      "public/window.svg",
+      "src/app/globals.css",
+      "src/app/layout.tsx",
+      "src/app/page.tsx",
+      "src/components/SnakeGame.tsx",
+      "src/types/game.ts",
+      "tsconfig.json"
+    ],
+    "total_lines_scanned": 6810,
+    "page_lines": 9,
+    "readme_lines": 56,
+    "next_version": "16.5.3",
+    "react_version": "19.3.1"
+  },
+  "artifacts": {
+    "work_dir": "runs/2026-12-20-1922/Gemma4-26B-64K/finished",
+    "response_bytes": 818,
+    "hermes_log_bytes": 0
+  },
+  "gpus_after": [
+    "0, NVIDIA GeForce RTX 3080, 9151 MiB, 10240 MiB, 580.196.07",
+    "1, NVIDIA GeForce GTX 1080, 7381 MiB, 8192 MiB, 580.196.07"
+  ]
+}

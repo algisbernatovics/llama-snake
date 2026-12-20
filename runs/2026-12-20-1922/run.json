@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-20",
+  "hermes_version": "Hermes Agent v0.23.3+1.gea43139.dirty (2026.9.24) \u00b7 stable \u00b7 local ea43139575c8",
+  "llama_build": "version: 1.1.1-dev (build 13171, commit 88405c1)",
+  "gpus": [
+    "0, NVIDIA GeForce RTX 3080, 9303 MiB, 10240 MiB, 580.196.07",
+    "1, NVIDIA GeForce GTX 1080, 7381 MiB, 8192 MiB, 580.196.07"
+  ],
+  "host": {
+    "cpu": "x86_64",
+    "os": "Linux 7.0.0-48-generic",
+    "gpu_note": "RTX 3080 10 GiB sm_86 + GTX 1080 8 GiB sm_61"
+  },
+  "prompt_sha256": "6c3c85f2f112760a26d879d3e48b2910087ae4c5a820df96da54cd56fe91fd06",
+  "script_sha256": "42323b75aeec87475c95f76a2ab8fa1bdb8c8230e6acb1a3e17b563ab06d51ff",
+  "reasoning_effort": "high",
+  "toolsets": "terminal,file,web,browser,todo",
+  "skills_toolset": "disabled",
+  "timeout_seconds": 5400
+}
