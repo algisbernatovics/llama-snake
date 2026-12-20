@@ -42,9 +42,9 @@ jobs:
         working-directory: snakes/${{ matrix.snake }}
         run: |
           if [ -f package-lock.json ]; then npm ci; else npm install; fi
-      - name: Typecheck
-        working-directory: snakes/${{ matrix.snake }}
-        run: npx tsc --noEmit
       - name: Production build
         working-directory: snakes/${{ matrix.snake }}
         run: npm run build
+      - name: Typecheck
+        working-directory: snakes/${{ matrix.snake }}
+        run: npx tsc --noEmit
